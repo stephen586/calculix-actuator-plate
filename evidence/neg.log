@@ -1,0 +1,14 @@
+PASS half coarse load
+PASS wrong direction
+PASS wrong material steel E or nu
+PASS large-displacement step linear static only
+PASS dynamic step expected one static step
+PASS extra plate clamp
+PASS incorrect stiffness direction
+PASS centred offset load
+PASS wrong pressure distribution despite correct total force and moment
+PASS gold failed 0
+PASS equivalent failed 0
+PASS missing failed 13
+PASS corrupted failed 1
+PASS no evidence failed 36

@@ -1,0 +1,9 @@
+# Size an actuator plate on four compliant mounts
+
+A positioning actuator overhangs two rows of bolted mounts. An alignment check alone cannot release the stock order. The mounts have a combined pull and shear limit, and the actuator has separate positioning and offset recovery duties. Which stock plate should we order? Identify the governing duty at each mount for vertical force, shear and combined utilisation. Show the evidence that rules out every lighter size. If no size qualifies, report that outcome.
+
+Use the five STEP solids and the project design schedule in /app/data/task/engineering_data.md. They define the steel, the bidirectional elastic mounting footprints, the two independent service actions, their source and all release limits. Perform a small-displacement linear static assessment using CalculiX and Gmsh. Screen each thickness for positioning deflection. For every size that clears that screen, qualify both duties including gauge stress and the individual pad demands. Determine which limit controls the stock order from the analysis.
+
+We need a repeatable three-dimensional stress and interface study. Use the physical measurement definitions, three-level refinement rules, input representations, units, tolerances and labels in /app/data/task/analysis_guide.md. Use the full plate with conforming solid elements. A point fixture or rigid link across a pad changes its local compliance.
+
+Write one labelled result per line in /app/answer.txt. Supply the input decks behind every reported analysis, including the recommended plate, in /app/fea/A/tNN/ and /app/fea/B/tNN/ as applicable. Include all required coarse.inp, medium.inp and fine.inp files. Use relative includes within /app/fea/. Keep that whole directory below 50 MB with inputs only. Keep output and solver scratch elsewhere. Avoid build, dist, target and .git directories. Each reported result will be checked against a fresh run of its own supporting analyses.
